@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Model checkpoints and weights
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Saved vocabulary
+vocabulary.pkl
+
+# Local datasets and cache
+data/
+.cache/
+huggingface_cache/
+
+# Local archives
+*.zip
+
+# Kaggle temporary files
+kaggle/working/
