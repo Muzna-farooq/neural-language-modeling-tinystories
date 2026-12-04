@@ -1,0 +1,6 @@
+Model,Best_Validation_Perplexity,Final_Training_Perplexity,Total_Training_Time,Total_Validation_Time,Checkpoint Epoch,Test Perplexity,Test Evaluation Time
+LSTM Baseline,25.9765,25.6368,3060.3123,59.3473,3,26.1356,20.3412
+LSTM Word Dropout,28.1701,42.1276,3068.6637,59.4605,3,28.4334,20.6731
+LSTM Variational Dropout,29.2481,37.5199,3059.373,59.667,3,29.5013,20.3644
+Neural NGram Context 4,65.3699,66.1401,3302.1812,63.6403,3,70.6929,21.6228
+Neural NGram,68.1926,67.1773,3180.0932,59.2849,3,71.2698,21.8141
